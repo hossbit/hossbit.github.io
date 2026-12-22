@@ -21,3 +21,6 @@ GitHub Pages installer hub for hossbit Linux tools.
   ```bash
   curl -fsSL https://hossbit.github.io/localvllm/install.sh | bash
   ```
+
+- [Persian Calendar](https://github.com/hossbit/persian_calender): no install, open
+  [hossbit.github.io/persian_calender](https://hossbit.github.io/persian_calender/)
